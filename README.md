@@ -21,4 +21,4 @@ I used Generative AI responsibly as a learning and coding assistant across these
 - Project 7 Chapter 16: Natural Language Processing<br>
 
 ## Link to the Project Notebooks<br>
-- [Link to Project on Google]([https://put-your-public-google-drive-link-here](https://drive.google.com/drive/folders/1CS1lRjyaKzAN2IYHznZ97X5NjRjsTsRj))<br>
+- [Link to Project on Google](https://drive.google.com/drive/folders/1CS1lRjyaKzAN2IYHznZ97X5NjRjsTsRj))<br>
